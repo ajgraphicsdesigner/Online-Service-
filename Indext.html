@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Online Seva Kendra</title>
+<meta name="claude:search" content="A private online service centre page in English and Marathi. Visitors see the list of services and send a WhatsApp enquiry. Simple mobile-first business website.">
+<style>
+:root{--bg:#f3f7f6;--card:#fff;--ink:#14302c;--brand:#0b5d52;--hi:#ffc83d;--line:#cfdedb;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1b19;--card:#162825;--ink:#e6f2ef;--line:#2c4641;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1b19;--card:#162825;--ink:#e6f2ef;--line:#2c4641;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,"Noto Sans Devanagari",sans-serif}
+header{background:var(--brand);color:#fff;padding:20px}
+.w{max-width:640px;margin:auto}
+h1{font-size:2rem;line-height:1.2;margin:18px 0 8px}
+h2{font-size:1.25rem;margin:28px 0 10px}
+button{font:inherit;border:1px solid #fff;background:none;color:#fff;border-radius:6px;padding:6px 14px}
+a.b{display:inline-block;background:var(--hi);color:#14302c;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px;margin:8px 8px 0 0}
+main{padding:0 20px 30px}
+ul{list-style:none;padding:0;margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px}
+li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 14px;border-bottom:1px solid var(--line)}
+li:last-child{border:0}
+li a{color:inherit;border:1px solid var(--line);border-radius:6px;padding:5px 12px;text-decoration:none;white-space:nowrap}
+small{display:block;margin-top:24px;opacity:.8}
+html[lang=en] .mr,html[lang=mr] .en{display:none}
+</style>
+</head>
+<body>
+<header><div class="w">
+<button id="l" type="button">मराठी</button>
+<h1><span class="en">Online Seva Kendra</span><span class="mr">ऑनलाइन सेवा केंद्र</span></h1>
+<p><span class="en">Help with cards, certificates and online applications.</span><span class="mr">कार्ड, दाखले आणि ऑनलाइन अर्जांसाठी मदत.</span></p>
+<a class="b" href="https://wa.me/918788218612">WhatsApp</a><a class="b" href="tel:+918788218612"><span class="en">Call</span><span class="mr">कॉल करा</span></a>
+</div></header>
+<main class="w">
+<h2><span class="en">Our services</span><span class="mr">आमच्या सेवा</span></h2>
+<ul id="s"></ul>
+<h2><span class="en">How it works</span><span class="mr">काम कसे होते</span></h2>
+<ol>
+<li style="display:list-item;border:0;padding:4px"><span class="en">Send us a WhatsApp message.</span><span class="mr">आम्हाला WhatsApp वर मेसेज करा.</span></li>
+<li style="display:list-item;border:0;padding:4px"><span class="en">We tell you the documents and charges.</span><span class="mr">आम्ही कागदपत्रे आणि शुल्क सांगतो.</span></li>
+<li style="display:list-item;border:0;padding:4px"><span class="en">We help you complete the application.</span><span class="mr">अर्ज पूर्ण करण्यास मदत करतो.</span></li>
+</ol>
+<small><span class="en">We are a private service provider, not a government office or government website. Never share your OTP or password in a message.</span><span class="mr">आम्ही खाजगी सेवा देणारे आहोत, सरकारी कार्यालय किंवा सरकारी वेबसाइट नाही. तुमचा OTP किंवा पासवर्ड मेसेजमध्ये कधीही पाठवू नका.</span></small>
+</main>
+<script>
+var names=["PAN Card","ABHA Card","Ayushman Card","E-Shram Card","Voter ID Card","Digital 7/12","APAAR ID","Farmer ID","MahaDBT 2.0","Maha ID / MahaSarathi"];
+document.getElementById("s").innerHTML=names.map(function(n){return '<li><span>'+n+'</span><a href="https://wa.me/918788218612?text='+encodeURIComponent("Hello, I need help with "+n)+'"><span class="en">Ask</span><span class="mr">विचारा</span></a></li>'}).join("");
+document.getElementById("l").onclick=function(){var h=document.documentElement,m=h.lang==="en";h.lang=m?"mr":"en";this.textContent=m?"English":"मराठी"};
+</script>
+</body>
+</html>
